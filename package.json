@@ -1,0 +1,17 @@
+{
+  "name": "sims-admin-panel",
+  "version": "1.0.0",
+  "description": "Premium Admin Panel for SIMS Inventory System",
+  "main": "index.js",
+  "scripts": {
+    "client": "npm start --prefix frontend",
+    "server": "npm run dev --prefix backend",
+    "dev": "concurrently --prefix \"[{name}]\" --names \"FRONTEND,BACKEND\" --prefix-colors \"cyan,yellow\" \"npm run client\" \"npm run server\"",
+    "install-all": "npm install && npm install --prefix frontend && npm install --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "author": "Antigravity",
+  "license": "ISC"
+}
